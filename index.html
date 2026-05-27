@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eleição de Benefícios 2026 - iFood</title>
+    <!-- Tailwind CSS para estilização -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        // Cores inspiradas na identidade iFood
+                        primary: '#EA1D2C', // Vermelho iFood
+                        primaryDark: '#B81320',
+                        light: '#F7F7F7',
+                        dark: '#3E3E3E',
+                        accent: '#8A2BE2' // Roxo para dar o toque "FoodLover" mencionado no texto
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .hero-pattern {
+            background-color: #EA1D2C;
+            background-image: radial-gradient(#B81320 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+    </style>
+</head>
+<body class="bg-light text-gray-800 font-sans antialiased">
+
+    <!-- Navegação -->
+    <nav class="bg-white shadow-md fixed w-full z-50 top-0">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center gap-3">
+                    <div class="bg-primary text-white p-2 rounded-lg">
+                        <i class="fas fa-heart text-2xl"></i>
+                    </div>
+                    <span class="font-extrabold text-2xl text-dark tracking-tight">Eleição de Benefícios <span class="text-primary">2026</span></span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#novidades" class="text-gray-600 hover:text-primary font-medium transition">Novidades</a>
+                    <a href="#feira" class="text-gray-600 hover:text-primary font-medium transition">Feira Dia D</a>
+                    <a href="#faq" class="text-gray-600 hover:text-primary font-medium transition">Dúvidas</a>
+                    <a href="#plataforma" class="bg-primary text-white font-bold px-6 py-2 rounded-full hover:bg-primaryDark transition shadow-lg">Aceder à Plataforma</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header / Hero Section -->
+    <header class="relative pt-20">
+        <div class="hero-pattern text-white relative z-10 py-20 lg:py-28">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-10">
+                <div class="w-full md:w-3/5 text-center md:text-left">
+                    <h2 class="text-white font-bold tracking-wider uppercase text-sm mb-3">Exclusivo para FoodLovers 💜</h2>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight mb-6">
+                        Seu guia completo para <br><span class="text-yellow-300">arrasar na eleição! 🔥</span>
+                    </h1>
+                    <p class="text-lg sm:text-xl text-red-50 mb-8 max-w-2xl">
+                        Chegou o momento de revisar e personalizar o seu pacote de benefícios flexíveis. Uma escolha consciente para o seu momento de vida e da sua família.
+                    </p>
+                    <div class="flex flex-col sm:flex-row justify-center md:justify-start gap-4">
+                        <div class="bg-white text-primary rounded-lg px-6 py-3 font-semibold shadow flex items-center justify-center gap-2">
+                            <i class="far fa-calendar-alt"></i> 15 a 22 de Junho
+                        </div>
+                        <div class="bg-primaryDark text-white border border-red-400 rounded-lg px-6 py-3 font-semibold flex items-center justify-center gap-2">
+                            <i class="fas fa-map-marker-alt"></i> Feira em Osasco (16/06)
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full md:w-2/5 flex justify-center">
+                    <div class="bg-white rounded-2xl p-8 shadow-2xl text-center text-dark transform rotate-2">
+                        <i class="fas fa-vote-yea text-6xl text-primary mb-4"></i>
+                        <h3 class="font-bold text-2xl mb-2">Autonomia Total</h3>
+                        <p class="text-gray-500 text-sm">Engajamento informado = Eleição consciente 🧠</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- As Grandes Novidades -->
+    <section id="novidades" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-extrabold text-dark mb-4">✨ As Grandes Novidades 2026</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto text-lg">Prepare-se! Este ano temos novidades incríveis que vão transformar a sua experiência com os benefícios.</p>
+                <div class="w-24 h-1 bg-primary mx-auto rounded mt-6"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-gray-50 p-8 rounded-2xl border border-gray-100 hover:shadow-lg transition">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-14 h-14 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center text-2xl">
+                            <i class="fas fa-paw"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-dark">Novidades incríveis no Meu Pet</h3>
+                    </div>
+                    <ul class="text-gray-600 space-y-2 list-disc list-inside mb-6">
+                        <li>Telemedicina gratuita</li>
+                        <li>Possibilidade de contratação fora da eleição</li>
+                        <li>Processos mais ágeis</li>
+                    </ul>
+                    <a href="#" class="block w-full text-center bg-gradient-to-r from-blue-500 to-indigo-500 text-white font-extrabold py-3 px-4 rounded-xl shadow-lg hover:shadow-xl hover:from-blue-600 hover:to-indigo-600 transform hover:-translate-y-1 transition duration-300 animate-pulse">
+                        🐾 Clique aqui pra garantir o melhor para o seu pet
+                    </a>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-gray-50 p-8 rounded-2xl border border-gray-100 hover:shadow-lg transition">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-14 h-14 bg-green-100 text-green-600 rounded-xl flex items-center justify-center text-2xl">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-dark leading-tight">Saúde pra quem sempre cuidou de você: <span class="text-green-600 block text-lg mt-1">inclua pais e avós no Avus Família!</span></h3>
+                    </div>
+                    <ul class="text-gray-600 space-y-2 list-disc list-inside mb-6">
+                        <li>Telemedicina 24h (clínico geral e especialidades).</li>
+                        <li>Sem restrição de idade ou condição pré-existente.</li>
+                        <li>Descontos de até 60% em medicamentos.</li>
+                        <li>Disponível para pais e agregados (valores diferenciados).</li>
+                    </ul>
+                    <a href="https://liviapaula-ux.github.io/avus1/" target="_blank" class="block w-full text-center bg-gradient-to-r from-green-500 to-teal-500 text-white font-extrabold py-3 px-4 rounded-xl shadow-lg hover:shadow-xl hover:from-green-600 hover:to-teal-600 transform hover:-translate-y-1 transition duration-300 animate-pulse">
+                        💚 Clique aqui e cuide de quem sempre cuidou de você
+                    </a>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-gray-50 p-8 rounded-2xl border border-gray-100 hover:shadow-lg transition">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-14 h-14 bg-purple-100 text-purple-600 rounded-xl flex items-center justify-center text-2xl">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-dark">Seguro de Vida para Pais</h3>
+                    </div>
+                    <ul class="text-gray-600 space-y-2 list-disc list-inside">
+                        <li>Inclusão de <strong>Assistência Funeral Ampliada</strong>.</li>
+                        <li>Atendimento social e acionamento de funerária.</li>
+                        <li>Disponível para pai, mãe, sogro e sogra.</li>
+                        <li>Cobertura de até R$ 10.000 no Brasil.</li>
+                    </ul>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-gray-50 p-8 rounded-2xl border border-gray-100 hover:shadow-lg transition">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-14 h-14 bg-yellow-100 text-yellow-600 rounded-xl flex items-center justify-center text-2xl">
+                            <i class="fas fa-piggy-bank"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-dark">Nova Previdência (Stay)</h3>
+                    </div>
+                    <ul class="text-gray-600 space-y-2 list-disc list-inside mb-6">
+                        <li>Isenção da taxa de carregamento e contribuição a partir de R$ 1.</li>
+                        <li><strong>Bónus Cashback:</strong> 10% na 1ª aplicação, +10% na 3ª e +15% na 6ª (até R$ 500).</li>
+                        <li>Adesão 100% digital via WhatsApp.</li>
+                    </ul>
+                    <a href="https://liviapaula-ux.github.io/stay2/#simulador" target="_blank" class="block w-full text-center bg-gradient-to-r from-yellow-400 to-yellow-500 text-dark font-extrabold py-3 px-4 rounded-xl shadow-lg hover:shadow-xl hover:from-yellow-300 hover:to-yellow-400 transform hover:-translate-y-1 transition duration-300 animate-pulse">
+                        ✨ Clique aqui e realize seus sonhos! 🚀
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feira Presencial -->
+    <section id="feira" class="py-20 bg-red-50 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="bg-white rounded-3xl shadow-xl overflow-hidden flex flex-col lg:flex-row">
+                <div class="bg-primary text-white p-10 lg:w-2/5 flex flex-col justify-center">
+                    <div class="inline-block bg-white text-primary font-bold px-3 py-1 rounded-full text-sm mb-4 w-max">DIA D</div>
+                    <h2 class="text-4xl font-extrabold mb-4">🎪 Feira de Benefícios</h2>
+                    <p class="text-red-100 text-lg mb-6">
+                        Venha tirar dúvidas, conhecer os parceiros, participar de experiências incríveis e concorrer a prêmios!
+                    </p>
+                    <div class="space-y-4 font-semibold">
+                        <p><i class="far fa-calendar text-xl w-8"></i> 16 de Junho de 2026</p>
+                        <p><i class="far fa-clock text-xl w-8"></i> Das 09h às 18h</p>
+                        <p><i class="fas fa-map-pin text-xl w-8"></i> Escritório Osasco</p>
+                    </div>
+                </div>
+                <div class="p-10 lg:w-3/5">
+                    <h3 class="text-2xl font-bold text-dark mb-6">O que esperar dos parceiros?</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <p class="font-bold text-primary"><i class="fas fa-stethoscope"></i> Bradesco Saúde</p>
+                            <p class="text-sm text-gray-600">Consultório móvel com exames rápidos e lounge de descanso.</p>
+                        </div>
+                        <div>
+                            <p class="font-bold text-primary"><i class="fas fa-coins"></i> Stay</p>
+                            <p class="text-sm text-gray-600">Máquina "pega dinheiro", simulador de sonhos e consultoria.</p>
+                        </div>
+                        <div>
+                            <p class="font-bold text-primary"><i class="fas fa-balance-scale"></i> Leggal</p>
+                            <p class="text-sm text-gray-600">Quiz jurídico interativo + sorteio de Cafeteira Nespresso.</p>
+                        </div>
+                        <div>
+                            <p class="font-bold text-primary"><i class="fas fa-dog"></i> Meu Pet Club</p>
+                            <p class="text-sm text-gray-600">Pet Day com espaço pet, aula de adestramento e brindes.</p>
+                        </div>
+                        <div>
+                            <p class="font-bold text-primary"><i class="fas fa-spa"></i> Wellhub</p>
+                            <p class="text-sm text-gray-600">Quick massage + sorteio Garmin Forerunner 55.</p>
+                        </div>
+                        <div>
+                            <p class="font-bold text-primary"><i class="fas fa-plane"></i> Travel Cash</p>
+                            <p class="text-sm text-gray-600">Roleta digital com créditos de viagem até R$ 250.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Como Participar -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-extrabold text-dark mb-4">Como Participar? 🚀</h2>
+                <div class="w-24 h-1 bg-primary mx-auto rounded mt-4"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center p-6">
+                    <div class="w-16 h-16 bg-red-100 text-primary rounded-full flex items-center justify-center text-2xl mx-auto mb-4 font-bold">1</div>
+                    <h3 class="text-xl font-bold mb-2">Aceda à Plataforma</h3>
+                    <p class="text-gray-600">Entre no período de 15 a 22/06 e reveja os seus benefícios atuais. Analise o que faz mais sentido para si.</p>
+                </div>
+                <div class="text-center p-6">
+                    <div class="w-16 h-16 bg-red-100 text-primary rounded-full flex items-center justify-center text-2xl mx-auto mb-4 font-bold">2</div>
+                    <h3 class="text-xl font-bold mb-2">Participe na Feira</h3>
+                    <p class="text-gray-600">No dia 16/06, vá a Osasco para tirar dúvidas pessoalmente, participar de experiências e ganhar brindes.</p>
+                </div>
+                <div class="text-center p-6">
+                    <div class="w-16 h-16 bg-red-100 text-primary rounded-full flex items-center justify-center text-2xl mx-auto mb-4 font-bold">3</div>
+                    <h3 class="text-xl font-bold mb-2">Confirme as Escolhas</h3>
+                    <p class="text-gray-600">Finalize a sua eleição consciente antes do dia 22/06. As novidades entram em vigor conforme o calendário!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Corporativo -->
+    <footer class="bg-dark text-gray-300 py-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8 border-b border-gray-700 pb-8">
+                <div>
+                    <h3 class="text-white text-xl font-bold mb-4">🌈 Diversidade e Inclusão</h3>
+                    <p class="text-sm leading-relaxed max-w-md">
+                        O iFood é uma empresa que cresce mais diversa a cada dia. Queremos que todos os FoodLovers se sintam representados e acolhidos nas suas escolhas. Todos os nossos parceiros respeitam as diferentes composições familiares e momentos de vida.
+                    </p>
+                </div>
+                <div>
+                    <h3 class="text-white text-xl font-bold mb-4">📞 Canais de Suporte</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><i class="fas fa-envelope text-primary w-6"></i> <strong>E-mail do RH:</strong> Dúvidas sobre elegibilidade e regras.</li>
+                        <li><i class="fas fa-question-circle text-primary w-6"></i> <strong>FAQ Online:</strong> Respostas às principais dúvidas na plataforma.</li>
+                        <li><i class="fab fa-whatsapp text-primary w-6"></i> <strong>WhatsApp Parceiros:</strong> Atendimento direto com Stay, Avus, Meu Pet, etc.</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="flex flex-col md:flex-row justify-between items-center text-xs">
+                <p>&copy; 2026 iFood. Eleição de Benefícios. Feito para os FoodLovers 💜</p>
+                <div class="mt-4 md:mt-0 space-x-4">
+                    <span>#EleicaoDeBeneficios2026</span>
+                    <span>#FoodLovers</span>
+                    <span>#BeneficiosQueImportam</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
